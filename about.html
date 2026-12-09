@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce la historia y el equipo de Barbería El Filo.">
+  <title>Nosotros | Barbería El Filo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a href="index.html" class="logo">Barbería <span>El Filo</span></a>
+      <button class="menu-boton" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">☰</button>
+      <nav id="menu" class="nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html" aria-current="page">Nosotros</a></li>
+          <li><a href="catalog.html">Servicios</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="encabezado-pagina">
+      <div class="contenedor">
+        <h1>Sobre nosotros</h1>
+        <p>Una barbería de barrio con estándares de primera.</p>
+      </div>
+    </header>
+
+    <section class="seccion" aria-labelledby="titulo-historia">
+      <div class="contenedor dos-columnas">
+        <article>
+          <h2 id="titulo-historia" style="text-align:left">Nuestra historia</h2>
+          <p>Barbería El Filo abrió sus puertas en 2015 con una sola silla y una idea simple: que cada cliente salga sintiéndose bien. Hoy somos un equipo de cuatro barberos que mantiene viva la tradición de la navaja y la toalla caliente.</p>
+          <p>Nos actualizamos constantemente en técnicas de degradado, diseños y cuidado de barba, para ofrecer lo mejor de lo clásico y lo moderno.</p>
+        </article>
+        <aside aria-label="Datos de la barbería">
+          <ul class="datos">
+            <li><strong>10+</strong> años de experiencia</li>
+            <li><strong>4</strong> barberos</li>
+            <li><strong>8</strong> servicios</li>
+            <li><strong>5k+</strong> clientes</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-valores" style="padding-top:0">
+      <div class="contenedor">
+        <h2 id="titulo-valores">Nuestros valores</h2>
+        <div class="rejilla">
+          <article class="caja">
+            <span class="icono" aria-hidden="true">🧼</span>
+            <h3>Higiene</h3>
+            <p>Herramientas desinfectadas y navajas desechables en cada servicio.</p>
+          </article>
+          <article class="caja">
+            <span class="icono" aria-hidden="true">🤝</span>
+            <h3>Respeto</h3>
+            <p>Escuchamos lo que quieres antes de tomar la máquina.</p>
+          </article>
+          <article class="caja">
+            <span class="icono" aria-hidden="true">⭐</span>
+            <h3>Calidad</h3>
+            <p>Cada corte se revisa con espejo antes de que te levantes de la silla.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>&copy; <span class="anio">2026</span> Barbería El Filo · Bonao, República Dominicana</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

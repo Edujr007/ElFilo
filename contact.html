@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reserva tu cita en Barbería El Filo.">
+  <title>Contacto | Barbería El Filo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a href="index.html" class="logo">Barbería <span>El Filo</span></a>
+      <button class="menu-boton" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">☰</button>
+      <nav id="menu" class="nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="catalog.html">Servicios</a></li>
+          <li><a href="contact.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="encabezado-pagina">
+      <div class="contenedor">
+        <h1>Contacto y citas</h1>
+        <p>Completa el formulario y te confirmamos el turno.</p>
+      </div>
+    </header>
+
+    <section class="seccion">
+      <div class="contenedor dos-columnas">
+        <section aria-labelledby="titulo-form">
+          <h2 id="titulo-form" style="text-align:left">Reserva tu cita</h2>
+          <form id="form-contacto" class="formulario" novalidate>
+            <div class="campo">
+              <label for="nombre">Nombre completo *</label>
+              <input type="text" id="nombre" name="nombre" required minlength="3" autocomplete="name" aria-describedby="error-nombre">
+              <span class="mensaje-error" id="error-nombre" aria-live="polite"></span>
+            </div>
+
+            <div class="campo">
+              <label for="correo">Correo electrónico *</label>
+              <input type="email" id="correo" name="correo" required autocomplete="email" aria-describedby="error-correo">
+              <span class="mensaje-error" id="error-correo" aria-live="polite"></span>
+            </div>
+
+            <div class="campo">
+              <label for="telefono">Teléfono *</label>
+              <input type="tel" id="telefono" name="telefono" required placeholder="809-555-1234"
+                     pattern="(\+1)?[\s\-]?(809|829|849)[\s\-]?\d{3}[\s\-]?\d{4}" autocomplete="tel" aria-describedby="error-telefono">
+              <span class="mensaje-error" id="error-telefono" aria-live="polite"></span>
+            </div>
+
+            <div class="campo">
+              <label for="servicio">Servicio *</label>
+              <select id="servicio" name="servicio" required aria-describedby="error-servicio">
+                <option value="">— Selecciona —</option>
+                <option>Corte clásico</option>
+                <option>Fade (degradado)</option>
+                <option>Perfilado de barba</option>
+                <option>Afeitado con toalla caliente</option>
+                <option>Corte infantil</option>
+                <option>Cejas</option>
+                <option>Combo corte + barba</option>
+                <option>Diseño / rayitas</option>
+              </select>
+              <span class="mensaje-error" id="error-servicio" aria-live="polite"></span>
+            </div>
+
+            <div class="campo completo">
+              <label for="fecha">Fecha deseada *</label>
+              <input type="date" id="fecha" name="fecha" required aria-describedby="error-fecha">
+              <span class="mensaje-error" id="error-fecha" aria-live="polite"></span>
+            </div>
+
+            <div class="campo completo">
+              <label for="mensaje">Comentario (opcional)</label>
+              <textarea id="mensaje" name="mensaje" rows="4" maxlength="300" aria-describedby="error-mensaje"></textarea>
+              <span class="mensaje-error" id="error-mensaje" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="boton">Enviar solicitud</button>
+            <p id="aviso" class="exito" role="status" hidden></p>
+          </form>
+        </section>
+
+        <aside aria-labelledby="titulo-info">
+          <h2 id="titulo-info" style="text-align:left">Dónde estamos</h2>
+          <ul class="info-contacto">
+            <li class="caja"><strong>📍 Dirección</strong><br>Calle Duarte #25, Bonao, Monseñor Nouel</li>
+            <li class="caja"><strong>📞 Teléfono</strong><br><a href="tel:+18095550000">809-555-0000</a></li>
+            <li class="caja"><strong>🕘 Horario</strong><br>Lun–Sáb: 9:00 a.m. – 8:00 p.m.<br>Dom: 9:00 a.m. – 1:00 p.m.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>&copy; <span class="anio">2026</span> Barbería El Filo · Bonao, República Dominicana</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Barbería El Filo: cortes clásicos, fades y arreglo de barba en Bonao.">
+  <title>Inicio | Barbería El Filo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a href="index.html" class="logo">Barbería <span>El Filo</span></a>
+      <button class="menu-boton" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">☰</button>
+      <nav id="menu" class="nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="catalog.html">Servicios</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titulo-hero">
+      <div class="contenedor">
+        <h1 id="titulo-hero">Tu estilo, bien definido</h1>
+        <p>Cortes clásicos, fades y arreglo de barba con atención de primera. Sin prisa y con buen ambiente.</p>
+        <a href="contact.html" class="boton">Reservar cita</a>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-porque">
+      <div class="contenedor">
+        <h2 id="titulo-porque">¿Por qué El Filo?</h2>
+        <p class="intro">Combinamos la barbería tradicional con las tendencias de hoy.</p>
+        <div class="rejilla">
+          <article class="caja">
+            <span class="icono" aria-hidden="true">✂️</span>
+            <h3>Barberos con experiencia</h3>
+            <p>Más de 10 años perfeccionando cortes clásicos y modernos.</p>
+          </article>
+          <article class="caja">
+            <span class="icono" aria-hidden="true">🪒</span>
+            <h3>Afeitado tradicional</h3>
+            <p>Toalla caliente, navaja y productos de calidad para tu piel.</p>
+          </article>
+          <article class="caja">
+            <span class="icono" aria-hidden="true">📅</span>
+            <h3>Citas sin espera</h3>
+            <p>Reserva tu turno y llega directo a la silla.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="franja" aria-labelledby="titulo-horario">
+      <div class="contenedor">
+        <h2 id="titulo-horario">Horario</h2>
+        <p>Lunes a sábado: 9:00 a.m. – 8:00 p.m. · Domingo: 9:00 a.m. – 1:00 p.m.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-cta">
+      <div class="contenedor" style="text-align:center">
+        <h2 id="titulo-cta">Mira todos nuestros servicios</h2>
+        <p class="intro">Precios claros, sin sorpresas.</p>
+        <a href="catalog.html" class="boton">Ver catálogo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>&copy; <span class="anio">2026</span> Barbería El Filo · Bonao, República Dominicana</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

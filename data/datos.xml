@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+<?xml-stylesheet type="text/xsl" href="catalogo.xsl"?>
+<catalogo negocio="Barbería El Filo">
+  <servicio id="s01" destacado="si">
+    <nombre>Corte clásico</nombre>
+    <categoria>Corte</categoria>
+    <descripcion>Corte a tijera y máquina con lavado y peinado final.</descripcion>
+    <precio>400</precio>
+    <duracion>30</duracion>
+  </servicio>
+  <servicio id="s02" destacado="si">
+    <nombre>Fade (degradado)</nombre>
+    <categoria>Corte</categoria>
+    <descripcion>Degradado bajo, medio o alto con acabado a navaja.</descripcion>
+    <precio>500</precio>
+    <duracion>40</duracion>
+  </servicio>
+  <servicio id="s03">
+    <nombre>Perfilado de barba</nombre>
+    <categoria>Barba</categoria>
+    <descripcion>Definición de líneas con navaja y aceite hidratante.</descripcion>
+    <precio>250</precio>
+    <duracion>20</duracion>
+  </servicio>
+  <servicio id="s04" destacado="si">
+    <nombre>Afeitado con toalla caliente</nombre>
+    <categoria>Barba</categoria>
+    <descripcion>Afeitado tradicional con toalla caliente y bálsamo.</descripcion>
+    <precio>350</precio>
+    <duracion>30</duracion>
+  </servicio>
+  <servicio id="s05">
+    <nombre>Corte infantil</nombre>
+    <categoria>Corte</categoria>
+    <descripcion>Para niños hasta 12 años, con paciencia y buen ambiente.</descripcion>
+    <precio>300</precio>
+    <duracion>25</duracion>
+  </servicio>
+  <servicio id="s06">
+    <nombre>Cejas</nombre>
+    <categoria>Detalles</categoria>
+    <descripcion>Limpieza y perfilado de cejas con navaja.</descripcion>
+    <precio>100</precio>
+    <duracion>10</duracion>
+  </servicio>
+  <servicio id="s07">
+    <nombre>Combo corte + barba</nombre>
+    <categoria>Combo</categoria>
+    <descripcion>Corte a elección más perfilado de barba completo.</descripcion>
+    <precio>600</precio>
+    <duracion>50</duracion>
+  </servicio>
+  <servicio id="s08">
+    <nombre>Diseño / rayitas</nombre>
+    <categoria>Detalles</categoria>
+    <descripcion>Líneas o diseños personalizados con máquina de detalle.</descripcion>
+    <precio>150</precio>
+    <duracion>15</duracion>
+  </servicio>
+</catalogo>

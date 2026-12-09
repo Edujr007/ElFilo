@@ -1,0 +1,15 @@
+<!ELEMENT catalogo (servicio+)>
+<!ATTLIST catalogo negocio CDATA #REQUIRED>
+
+<!ELEMENT servicio (nombre, categoria, descripcion, precio, duracion)>
+<!ATTLIST servicio
+    id        ID            #REQUIRED
+    destacado (si|no)       "no">
+
+<!ELEMENT nombre      (#PCDATA)>
+<!ELEMENT categoria   (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT precio      (#PCDATA)>
+<!ATTLIST precio moneda CDATA #FIXED "RD$">
+<!ELEMENT duracion    (#PCDATA)>
+<!ATTLIST duracion unidad (min) "min">
